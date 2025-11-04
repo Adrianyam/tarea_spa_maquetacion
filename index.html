@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <meta name="descripcion" content="Descripcion del sitio web">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <title>Spa</title>
+</head>
+<body>
+  <hr>
+
+  <div class="padre1">
+    <div class="imgpri">
+      <img src="imagenes/logocabecera.jpg">
+    </div>
+
+    <div class="imgsec">
+      <img src="imagenes/icono_facebook.jpg" alt="">
+
+      <img src="imagenes/icono_instagram.jpg" alt="">
+
+      <img src="imagenes/icono_twitter.jpg" alt="">
+    </div>
+  </div>
+<br>
+  <div class="padre2">
+    <div class="menu">
+      <a href="#">Galeria</a>
+      <a href="#">Precios</a>
+      <a href="#">Contactos</a>
+      <a href="#">Equipo</a>
+    </div>
+  </div>
+
+  <div class="padre3">
+    <div class="promo">
+      <br><br><br>
+      <h1>PROMOCIONES DE MARZO</h1>
+
+      <p>Se acerca la epoca de playa y por eso preparamos estas dos promociones especiales ideales para ti</p>
+    </div>
+    <br><br><br>
+
+    <div class="btn1">
+      <a href="#">Solicitar promocion</a>
+      <a href="#">ver Video</a>
+    </div>
+  </div>
+  <br>
+
+  <div class="padre4">
+    <div class="science">
+      <h2 class="derecha">Los productos Science of Beauty</h2>
+      <br>
+      <p class="derecha">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas soluta tempore quam illo aliquid assumenda in enim recusandae neque alias et dolorum veniam quos consequatur asperiores perferendis error, minima corrupti! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Temporibus ab architecto vero fugit ex praesentium tenetur quaerat totam consequatur enim quam aliquid, eum amet accusantium. Fugit, officiis fuga? Saepe, provident!</p>
+    </div>
+
+    <div class="velas">
+      <img src="imagenes/fotovelas.jpg">
+    </div>
+  </div>
+
+  <div class="padre5">
+    <br>
+    <h2 class="centro">Buscamos talento para integrarlos a nuestro equipo</h2>
+    <br>
+    <div class="noseimg">
+      <img src="imagenes/fotoaromatizante.jpg">
+    </div>
+
+    <div class="sebusca">
+      <p><span class="negrita">Puesto de trabajo para Recepcionista</span>
+        <br>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Atque consequuntur sed hic ut expedita mollitia nesciunt accusamus numquam nobis quas suscipit quia tenetur tempora vitae ab, non exercitationem. Dolor, id.
+      </p>
+      <br>
+      <p><span class="negrita">Puesto de trabajo para Masajista</span>
+        <br>
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatibus sunt aliquid voluptatum ea temporibus eum vel, minus repellat ex culpa commodi dolores, repudiandae reiciendis, explicabo quod suscipit. Suscipit, praesentium? Nulla!
+      </p>
+      <br>
+      <p><span class="negrita">Puesto de trabajo para Nutriologo</span>
+        <br>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Earum dolore cumque illo perferendis harum. Neque tenetur libero pariatur quas consectetur fuga quasi deserunt aperiam, nisi iusto, ipsa alias hic nihil.
+      </p>
+    </div>
+  </div>
+
+  <div class="padre6">
+    <div class="cont1">
+      <br>
+      <h2>Recibe noticias y promociones de SPA SALON</h2>
+
+      <p>Un lugar para consentirte de pies a cabeza
+        <br>
+        servicio de salon estetica y Spa personalizado
+      </p>
+      <br>
+      <p><span class="rosado">TELEFONO:</span> 999 420 8871</p>
+      <br>
+      <p><span class="rosado">CORREO:</span> info@spasalon.com</p>
+      <br>
+      <div class="contform">
+        <form action="submit.html" class="form1" enctype="text/plain" method="post">
+          <label class="negrita label1">Tu direccion de correo electronico</label>
+          <br><br>
+          <input type="email" class="input1" id="email" name="email" placeholder="tunombre@example.com">
+          <br><br>
+          <button class="btnenviar" id="btn">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="cont2">
+      <br>
+      <h2>Nuestras instalaciones</h2>
+      <br>
+      <iframe width="450" height="260" src="https://www.youtube.com/embed/w4qaODLR_Xg?si=0yfGZmbxqqYcNmTu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+  <br><br><br><br>
+  <div class="padre7">
+    <div class="minipadre">
+      <div class="imglogo">
+      <img src="imagenes/logo_spa.png">
+    </div>
+
+    <div class="nombre rosado">
+      <p>Adrian Gamaliel Yam Quiñones</p>
+      <p>Programacion web</p>
+      <p>7SB</p>
+    </div>  
+    </div>
+  </div>
+<hr>
+
+<script type="text/javascript">
+$("#btn").click(function () {
+  if ($("#email").val().trim () == "") {
+    alert("El campo email es obligatorio");
+    $("#nombre").focus();
+    return false;
+  }
+});
+
+
+ 
+ 
+</script>
+</body>
+</html>
